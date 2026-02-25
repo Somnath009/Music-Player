@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Player</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="music-player">
+        <nav>
+          <div class="circle"><i class="ri-arrow-left-s-line"></i></div>
+          <div class="circle"><i class="ri-menu-line"></i></div>
+        </nav>
+
+        <img
+          src="https://cdn-images.dzcdn.net/images/cover/22f4e4606f6b9a7bad96f74fa42c3778/0x1900-000000-80-0-0.jpg"
+          alt=""
+        />
+
+        <h1>SOFTLY</h1>
+        <p>KARAN AUJLA</p>
+
+        <audio id="song">
+          <source src="media/Softly Making Memories 128 Kbps.mp3" />
+        </audio>
+        <input type="range" value="0" id="progress-bar" />
+
+        <div class="controls">
+          <div><i class="ri-rewind-line"></i></div>
+          <div onclick="playPause()">
+            <i class="ri-play-large-fill" id="ctrlBtn"></i>
+          </div>
+          <div><i class="ri-speed-line"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
